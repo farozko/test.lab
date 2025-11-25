@@ -1,0 +1,13 @@
+== Decoding a JWT token
+
+Let's try decoding a JWT token, for this you can use the webWolfLink:JWT[target=jwt] functionality inside WebWolf.
+Given the following token:
+
+[source]
+----
+NB: The token below is a placeholder. You must generate a valid token from the application login page.
+
+eyJhbGciOiJIUzI1NiJ9.ew0KICAiYXV0aG9yaXRpZXMiIDogWyAiUk9MRV9BRE1JTiIsICJST0xFX1VTRVIiIF0sDQogICJ1c2VyX25hbWUiIDogImV4YW1wbGVfdXNlciINCn0.<SIGNATURE_REDACTED>
+----
+
+Copy and paste your own token to decode it.
